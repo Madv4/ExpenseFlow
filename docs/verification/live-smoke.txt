@@ -1,0 +1,6 @@
+PASS live health endpoint
+PASS live register/login with signed tokens
+PASS live budget example: spent 5500, remaining -500, EXCEEDED; cross-user 404; anonymous 401
+PASS live update/delete recalculation
+PASS live dashboard, CSV attachment, Swagger UI and OpenAPI (21 operations)
+LIVE SMOKE TEST PASSED
